@@ -103,11 +103,13 @@ a {
     margin-bottom: 16px;
     width: 568px;
     text-align: center;
+    margin-bottom: 35px;
 }
 
 .section-one-img {
     max-width: 100%;
     height: auto;
+    margin-top: 45px;
 }
 
 .section-two {
